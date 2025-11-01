@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="genres">
+        <item>Роман</item>
+        <item>Фантастика</item>
+        <item>Детектив</item>
+        <item>Фэнтези</item>
+        <item>Научная литература</item>
+        <item>Биография</item>
+        <item>Исторический</item>
+        <item>Ужасы</item>
+        <item>Приключения</item>
+        <item>Поэзия</item>
+        <item>Драма</item>
+        <item>Комедия</item>
+        <item>Триллер</item>
+        <item>Мистика</item>
+        <item>Научпоп</item>
+    </string-array>
+</resources>
